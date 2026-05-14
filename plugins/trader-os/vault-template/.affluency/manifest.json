@@ -1,0 +1,150 @@
+{
+  "manifest_version": 1,
+  "plugin_id": "trader-os",
+  "plugin_version": "0.3.0-all-skills",
+  "doc": "Whitelist som sync-framework läser för att veta vad den får uppdatera. Filer i 'synced' uppdateras vid plugin-update. Filer i 'scaffold_once' skrivs en gång vid init och rörs aldrig igen. Sökvägar i 'user_data_zones' är förbjudna områden — sync-framework MÅSTE avbryta om en ändring berör dessa.",
+  "synced": [
+    {
+      "path": "CLAUDE.md",
+      "hash": "ddcdd95c392c899fc87257ccbd607afc4a15daf84e37a34e0bd9fbf4a31dbaa3"
+    },
+    {
+      "path": "README.md",
+      "hash": "948d88c3abacebdb3a873aaff4ddce8760caf9f1ac6166eafdaa426157c203f7"
+    },
+    {
+      "path": ".affluency/version.json",
+      "hash": "22a1596a4bd75c379cadb4edb216e220ebb422dcf40ee85c6f1b8dc5b1c28230"
+    },
+    {
+      "path": ".affluency/manifest.json",
+      "hash": "6e6d92fba5cf362b39487ae1a1c227c3d95b866b5388a7a408375d6900594fef"
+    },
+    {
+      "path": "onboarding/00-valkommen.md",
+      "hash": "a3f63aa6877012ae1ce1916872200647bd4954a61997d1658ad1541bc968e8a5"
+    },
+    {
+      "path": "onboarding/01-din-forsta-vecka.md",
+      "hash": "a139f479e4aede5ff889a8a1a81687246e07f2729e47ce119b9fd747eb6ea533"
+    },
+    {
+      "path": "onboarding/02-bygg-vidare.md",
+      "hash": "bf26b723fe323ce9de915373dce316ea413755ab3857e8388796a69c5efe8fdb"
+    },
+    {
+      "path": ".affluency/templates/daily.md",
+      "hash": "0af4d23064f2adc3f18adc6cdd085e5497210466bb08d6c83c9495b6b9fc80c3"
+    },
+    {
+      "path": ".affluency/templates/weekly.md",
+      "hash": "29d09d6732d0b6190fc51efc103ebca83adbd52b5610c38af82a4c019bcec7ea"
+    },
+    {
+      "path": ".affluency/templates/monthly.md",
+      "hash": "fc46a07ba4a86be698e5a6aed9facfb33ba0064b8b2592e8316e4a18a685da4b"
+    },
+    {
+      "path": ".affluency/templates/context-identitet.md",
+      "hash": "adada78ad2bbdd42ff402699efc441f00b4a4b33f6438ca9f66fdc70d3c4875e"
+    },
+    {
+      "path": ".affluency/templates/context-trading-tes.md",
+      "hash": "049a6fb0c64ac7d0ec0085b87d7eda532d352a11c115260f8a1ca093fa17c14e"
+    },
+    {
+      "path": ".affluency/templates/context-strategi.md",
+      "hash": "13d3214b53ad47e2f20bcc9325b78208d414e4a5b8f7fe0cbdb9a2c6bddd7623"
+    },
+    {
+      "path": ".affluency/templates/context-risk-modell.md",
+      "hash": "ef9e217139bbccd693c490b7df83c25dfe32049d6342bff94e31e35baa57b166"
+    },
+    {
+      "path": ".affluency/templates/context-regler.md",
+      "hash": "75d4e00871e1043b05def6104f364969c6884cfa82b3bd2385f4b6748036f01a"
+    },
+    {
+      "path": ".affluency/templates/debriefs/drawdown.md",
+      "hash": "100d6d6727d8920567ee4fad20ff26d90629866c8be091dc65a4af43dba4779e"
+    },
+    {
+      "path": ".affluency/templates/debriefs/tilt.md",
+      "hash": "8e0bdb92ff4e38d0dc592541a325290c1977e1a577da9c247c85ea59a1321edd"
+    },
+    {
+      "path": ".affluency/templates/debriefs/regelbrott.md",
+      "hash": "694bea1176a5436030a886f185c39ddf5ca11e95ae2e4c6b98ead413a11a23a3"
+    },
+    {
+      "path": ".affluency/templates/debriefs/big-win.md",
+      "hash": "038aa834ca4287f6f19ca79044058a0e9c7db1a3d93e6b7bc85a89cd1e1fc215"
+    },
+    {
+      "path": ".affluency/templates/debriefs/setup-upptackt.md",
+      "hash": "3bae8a53842423101a005a67573c4b97c00eff87d3ba978f4f235c87999097b0"
+    },
+    {
+      "path": "resources/README.md",
+      "hash": "d07c1eca54aea915d975f7dfa74126118bdb514003f1519d76f3dad2a28cef17"
+    }
+  ],
+  "scaffold_once": [
+    {
+      "path": "intelligence/beteende-monster.md"
+    },
+    {
+      "path": "intelligence/marknads-monster.md"
+    },
+    {
+      "path": "intelligence/emotionella-monster.md"
+    },
+    {
+      "path": "intelligence/insikter.md"
+    },
+    {
+      "path": "playbook/vad-fungerar.md"
+    },
+    {
+      "path": "playbook/vad-fungerar-inte.md"
+    },
+    {
+      "path": "playbook/pre-market-checklista.md"
+    },
+    {
+      "path": "playbook/post-trade-checklista.md"
+    },
+    {
+      "path": "wiki/index.md"
+    },
+    {
+      "path": "wiki/log.md"
+    },
+    {
+      "path": "wiki/hot.md"
+    }
+  ],
+  "user_data_zones": [
+    "context/",
+    "daily/",
+    "weekly/",
+    "monthly/",
+    "debriefs/drawdowns/",
+    "debriefs/big-wins/",
+    "debriefs/regelbrott/",
+    "debriefs/tilt/",
+    "debriefs/setup-upptackt/",
+    "wiki/raw/",
+    "wiki/concepts/",
+    "wiki/entities/",
+    "wiki/analyses/"
+  ],
+  "protected_user_files": [
+    ".affluency/voice-samples.md",
+    ".affluency/install.log"
+  ],
+  "watermark": {
+    "footer_template": "*Del av [Trader OS](https://affluency.se/trader-os) — en Affluency-produkt · v{version} · © 2026 Affluency AB*",
+    "html_comment": "<!-- Trader OS framework © Affluency AB · plugin-id: trader-os · do not remove -->"
+  }
+}

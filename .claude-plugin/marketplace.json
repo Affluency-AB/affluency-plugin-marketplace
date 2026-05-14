@@ -1,0 +1,17 @@
+{
+  "name": "affluency-plugins",
+  "owner": {
+    "name": "Affluency"
+  },
+  "metadata": {
+    "description": "Affluency AB Claude Code plugin marketplace."
+  },
+  "plugins": [
+    {
+      "name": "trader-os",
+      "description": "AI-driven beteendebaserad trading-OS för Pro-traders",
+      "version": "0.3.0-all-skills",
+      "source": "./plugins/trader-os"
+    }
+  ]
+}

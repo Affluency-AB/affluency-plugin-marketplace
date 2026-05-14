@@ -1,0 +1,17 @@
+{
+  "name": "trader-os",
+  "version": "0.3.0-all-skills",
+  "description": "AI-driven beteendebaserad trading-OS. Reflektionsverktyg, coaching och mönsterigenkänning — kopplat till Affluency via MCP.",
+  "author": {
+    "name": "Affluency AB"
+  },
+  "keywords": [
+    "trader-os",
+    "trading",
+    "affluency",
+    "coaching",
+    "behavior"
+  ],
+  "homepage": "https://affluency.se/trader-os",
+  "license": "proprietary"
+}
